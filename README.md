@@ -3,7 +3,8 @@
 A web-based surveillance and early-warning system that turns routine malaria data into **next-month risk predictions, case forecasts, hotspot maps, alerts and recommended actions** for all **114 districts** of Zambia.
 
 Final-year project, Information and Communication University (Systems Engineering).
-Authors: Stephania Bwalya and Moses Mupeta.
+Authors: Stephania Bwalya 
+Supervisor: Moses Mupeta.
 
 > **Documentation only.** This repository contains the write-up and screenshots, not the source code.
 > **Data note:** the case numbers shown in the screenshots are **synthetic**, generated for development and demonstration. They are not real Ministry of Health figures. The village-level hotspot data is also simulated.
